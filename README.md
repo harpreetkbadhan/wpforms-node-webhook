@@ -1,27 +1,106 @@
-# WPForms Node.js Webhook Receiver
+# WPForms Webhook to Node.js API | WordPress Form to MongoDB Integration
 
-A production-ready **Node.js + Express webhook API** for receiving and storing **WPForms** (WordPress) form submissions in MongoDB.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D14.0.0-brightgreen)](https://nodejs.org/)
+[![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?logo=mongodb&logoColor=white)](https://www.mongodb.com/)
+[![Express.js](https://img.shields.io/badge/Express.js-000000?logo=express&logoColor=white)](https://expressjs.com/)
 
-Perfect for decoupling your WordPress forms from your WordPress database, enabling you to:
-- Store form data in a separate database
-- Build custom dashboards and analytics
-- Integrate forms with external services
-- Scale form submissions independently
+> **Production-ready Node.js + Express webhook receiver** for **WPForms WordPress plugin** | Store contact form submissions in **MongoDB** | REST API for form data management
+
+## 🎯 What is this?
+
+A complete **webhook integration solution** that receives **WordPress WPForms contact form submissions** and stores them in **MongoDB database**. Perfect for developers who want to:
+
+- ✅ **Separate WordPress forms from WordPress database** (decouple data storage)
+- ✅ **Build custom dashboards** and analytics for form submissions
+- ✅ **Integrate contact forms with external services** (CRM, email marketing, etc.)
+- ✅ **Scale form submissions** independently from WordPress
+- ✅ **Create REST API endpoints** to access form data programmatically
+- ✅ **Secure webhook authentication** with HMAC-SHA256 signature verification
+
+## 🔍 Keywords & Use Cases
+
+**Search Terms:** WPForms webhook, WordPress form to MongoDB, WPForms API integration, WordPress contact form database, Node.js webhook receiver, WPForms to Express.js, WordPress form submissions API, WPForms MongoDB storage, contact form webhook handler, WPForms REST API, WordPress form data export, WPForms integration Node.js
+
+**Perfect for:**
+- 🏢 **Agencies** managing multiple WordPress client sites
+- 📊 **Analytics platforms** aggregating form data from multiple sources
+- 🔗 **Integration specialists** connecting WordPress forms to external systems
+- 🚀 **Scalable applications** requiring separate database for form submissions
+- 💼 **Enterprise solutions** needing centralized form data management
+
+## ⚡ Quick Example
+
+```javascript
+// Receive WPForms webhook and save to MongoDB
+POST /api/contactforms
+Authorization: Bearer your-secret-key
+
+{
+  "firstName": "John",
+  "lastName": "Doe",
+  "email": "john@example.com",
+  "message": "Hello from WordPress!"
+}
+// ✅ Saved to MongoDB with automatic validation
+```
 
 ## ✨ Features
 
 - 🔐 **Dual Authentication Support**
   - Bearer Token authentication (simple, recommended for testing)
   - WPForms HMAC-SHA256 signature verification (production-ready)
-- 📦 **MongoDB Integration** with Mongoose ODM
-- 🚀 **Express.js** REST API
-- 📄 **Pagination Support** for listing submissions
-- 🔍 **Search & Filter** capabilities
-- 🧪 **Postman-ready** for easy testing
-- 🌐 **WordPress/WPForms Compatible**
-- ⚙️ **Production Ready** (Plesk, Passenger, PM2, Docker)
+  - Secure webhook endpoint protection
+- 📦 **MongoDB Database Integration** with Mongoose ODM
+  - NoSQL document storage for form submissions
+  - Automatic data validation and indexing
+  - Works with MongoDB Atlas (cloud) or local MongoDB
+- 🚀 **Express.js REST API Backend**
+  - RESTful API endpoints for CRUD operations
+  - JSON response format
+  - Pagination and sorting support
+- 📄 **Contact Form Data Management**
+  - Store: First name, last name, email, phone, company, service, message
+  - Automatic timestamps (createdAt, updatedAt)
+  - Email validation
+- 🔍 **Query & Filter** capabilities
+- 🧪 **Postman-ready** for easy API testing
+- 🌐 **WordPress Plugin Compatible** (WPForms Pro required)
+- ⚙️ **Production Ready Deployment**
+  - Docker support
+  - PM2 process manager
+  - Plesk/Passenger compatible
+  - Environment-based configuration
 
 ---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose | Version |
+|------------|---------|---------|
+| **Node.js** | JavaScript runtime environment | ≥14.0.0 |
+| **Express.js** | Web framework for REST API | ^4.18.2 |
+| **MongoDB** | NoSQL database for data storage | Any |
+| **Mongoose** | MongoDB ODM (Object Data Modeling) | ^8.0.3 |
+| **WPForms Pro** | WordPress form builder plugin | Any |
+| **Crypto (HMAC)** | Webhook signature verification | Built-in |
+
+## 🔧 Common Problems This Solves
+
+**Are you searching for solutions to these problems?**
+
+- ❓ "How to send WPForms data to external database?"
+- ❓ "WPForms webhook integration with Node.js"
+- ❓ "Store WordPress form submissions in MongoDB"
+- ❓ "Create API from WPForms submissions"
+- ❓ "WPForms to custom database integration"
+- ❓ "Separate WordPress forms from WordPress hosting"
+- ❓ "WPForms webhook receiver Node.js Express"
+- ❓ "How to integrate WPForms with REST API?"
+- ❓ "WPForms data export to MongoDB automatically"
+- ❓ "WordPress contact form webhook handler"
+
+**✅ This repository provides the complete solution!**
 
 ## 📋 Table of Contents
 
@@ -55,7 +134,7 @@ Before you begin, ensure you have the following installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/yourusername/wpforms-node-webhook.git
+git clone https://github.com/harpreetkbadhan/wpforms-node-webhook.git
 cd wpforms-node-webhook
 ```
 
@@ -647,8 +726,8 @@ SOFTWARE.
 If you find this project helpful, please consider:
 
 - ⭐ **Starring the repository**
-- 🐛 **Reporting bugs** via [GitHub Issues](https://github.com/yourusername/wpforms-node-webhook/issues)
-- 💡 **Suggesting features** via [GitHub Discussions](https://github.com/yourusername/wpforms-node-webhook/discussions)
+- 🐛 **Reporting bugs** via [GitHub Issues](https://github.com/harpreetkbadhan/wpforms-node-webhook/issues)
+- 💡 **Suggesting features** via [GitHub Discussions](https://github.com/harpreetkbadhan/wpforms-node-webhook/discussions)
 - 📢 **Sharing with others** who might benefit
 
 ---
@@ -667,10 +746,51 @@ If you find this project helpful, please consider:
 
 For questions or support, please open an issue on GitHub or contact the maintainer.
 
-**Author:** Your Name
-**GitHub:** [@yourusername](https://github.com/yourusername)
-**Email:** your.email@example.com
+**Author:** Harpreet Kumar
+**GitHub:** [@harpreetkbadhan](https://github.com/harpreetkbadhan)
+**Email:** harpreetkbadhan@gmail.com
+
+---
+
+## 🏷️ GitHub Topics (Add these to your repository)
+
+When you create your GitHub repository, add these topics for better discoverability:
+
+```
+wpforms, wordpress, webhook, nodejs, express, mongodb, mongoose, contact-form,
+form-submissions, rest-api, wordpress-plugin, wpforms-integration, webhook-receiver,
+form-data, wordpress-forms, wpforms-api, contact-form-api, mongodb-integration,
+express-api, wordpress-webhook, form-handler, wpforms-webhook, nodejs-webhook
+```
+
+**How to add topics:** Go to your GitHub repo → About section (⚙️ Settings) → Add topics
+
+## 🔎 SEO Keywords & Related Searches
+
+This project helps with:
+- WPForms webhook integration
+- WordPress contact form to database
+- WPForms API Node.js
+- WordPress form submissions REST API
+- WPForms MongoDB integration
+- Contact form webhook handler
+- WordPress form data export
+- WPForms to external database
+- Node.js webhook receiver for WordPress
+- WPForms custom integration
+- WordPress form backend API
+- Store WordPress forms separately
+- WPForms webhook endpoint
+- Contact form API integration
+- WordPress form automation
+- WPForms data management
+- Custom WordPress form handler
+- WPForms webhook tutorial
+- WordPress form to MongoDB tutorial
+- Node.js Express webhook API
 
 ---
 
 **Made with ❤️ for the WordPress and Node.js communities**
+
+**⭐ If this project helps you, please star it on GitHub!**
